@@ -156,7 +156,7 @@ if uploaded_file is not None:
             )
 
             output_filename = (
-                f"{uploaded_file.name.rsplit('.', 1)[0]}_converted.xlsx"
+                f"{propertiestowing_converted.xlsx"
             )
 
             st.download_button(
