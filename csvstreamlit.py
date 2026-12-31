@@ -155,9 +155,7 @@ if uploaded_file is not None:
                 "property records processed."
             )
 
-            output_filename = (
-                f"{propertiestowing_converted.xlsx"}
-            )
+            output_filename = "propertiestowing_converted.xlsx"
 
             st.download_button(
                 label="Download Excel file",
