@@ -96,10 +96,6 @@ def create_excel(df):
 st.set_page_config(page_title="CSV to Excel Converter", page_icon="📄", layout="centered")
 
 st.title("CSV to Excel Converter")
-st.write(
-    "Upload a POINT-based CSV file to convert it into an Excel workbook "
-    "using the GREGG'S PROPERTIES column layout."
-)
 
 uploaded_file = st.file_uploader("Choose a CSV file", type=["csv"])
 
